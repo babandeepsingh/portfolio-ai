@@ -27,7 +27,6 @@ const langfuse = new Langfuse({
   baseUrl: process.env.LANGFUSE_BASE_URL!,
 });
 
-// ✅ Define allowed origins
 const allowedOrigins = [
   "http://localhost:3002",
   "http://localhost:3000",
@@ -35,12 +34,19 @@ const allowedOrigins = [
   "https://profile.babandeep.in",
 ];
 
-// ✅ CORS helper
+function isOriginAllowed(origin: string | null): boolean {
+  if (!origin) return true;
+  if (allowedOrigins.includes(origin)) return true;
+  // Allow all Vercel preview deployments for this project
+  if (origin.endsWith(".babandeepsinghs-projects.vercel.app")) return true;
+  return false;
+}
+
 function corsResponse(body: any, origin: string | null, status = 200) {
   const headers = new Headers({
     "Content-Type": "application/json",
   });
-  if (origin && allowedOrigins.includes(origin)) {
+  if (origin && isOriginAllowed(origin)) {
     headers.set("Access-Control-Allow-Origin", origin);
     headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
     headers.set("Access-Control-Allow-Headers", "Content-Type, Authorization");
@@ -48,16 +54,14 @@ function corsResponse(body: any, origin: string | null, status = 200) {
   return new NextResponse(JSON.stringify(body), { status, headers });
 }
 
-// ✅ Handle OPTIONS (preflight) requests
 export async function OPTIONS(req: NextRequest) {
   const origin = req.headers.get("origin");
   return corsResponse({}, origin);
 }
 
-// ✅ Handle POST requests
 export async function POST(req: NextRequest) {
   const origin = req.headers.get("origin");
-  if (origin && !allowedOrigins.includes(origin)) {
+  if (origin && !isOriginAllowed(origin)) {
     return corsResponse({ error: "CORS not allowed" }, origin, 403);
   }
 
@@ -144,7 +148,6 @@ export async function POST(req: NextRequest) {
 
     const response = result.toTextStreamResponse();
 
-    // ✅ Attach CORS headers to the streaming response
     response.headers.set("Access-Control-Allow-Origin", origin || "*");
     response.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
     response.headers.set("Access-Control-Allow-Headers", "Content-Type, Authorization");
