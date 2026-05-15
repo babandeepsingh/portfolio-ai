@@ -2,7 +2,7 @@
   {
     "id": 1,
     "info": "Babandeep Singh",
-    "description": "Graduated from LPU Jalandhar, Experienced Software Engineer focusing on GenAI. Born and raised in Amritsar, Punjab. I currently live in Noida."
+    "description": "I'm Babandeep Singh, a Full Stack Developer & AI Systems Lead based in Noida, India, with 9+ years of experience building scalable, cloud-native platforms across Healthcare, Retail, and Telecoms. Born and raised in Amritsar, Punjab. Graduated from LPU Jalandhar."
   },
   {
     "id": 2,
@@ -12,7 +12,7 @@
   {
     "id": 3,
     "info": "Profession",
-    "description": "Experienced Full Stack Lead Software Engineer"
+    "description": "Full Stack Developer & AI Systems Lead with 9+ years of experience. Currently leading the HIQ project at Axtria — designing end-to-end architecture, driving AI integration using Python, FastAPI, Anthropic SDK, and OpenAI SDK, and successfully migrating from LangChain/LangGraph to the Anthropic API. Doubled team delivery velocity by adopting Claude Code into the engineering workflow."
   },
   {
     "id": 4,
@@ -28,5 +28,35 @@
     "id": 6,
     "info": "Experience",
     "description": "Lead Software Engineer at Axtria (Jul 2023–Present): Leading scalable web platforms using React.js, Node.js, Next.js, GraphQL, and TypeScript for 10K+ users. Built micro-frontends with Module Federation, optimized PostgreSQL performance, integrated LangFlow, LangChain, Langfuse, and OpenAI/LLM pipelines for GenAI/NLP. Developed a 'Talk to Your Database' app for interactive data queries.\n\nSoftware Developer at NTT Ltd. (Oct 2020–Jul 2023): Built responsive React apps, re-architected microservices using Serverless & Azure Functions, modernized SOAP to REST APIs, and implemented Redis caching & AWS Lambda flows.\n\nSenior Software Developer at Coforge (Jul 2019–Oct 2020): Developed React dashboards, created internal design systems with Storybook, improved CI/CD via Jenkins, and mentored engineers.\n\nProgrammer Analyst at Cognizant (Sept 2016–Jul 2019): Contributed to full-stack apps, migrated AngularJS to Angular 6, built WebSocket notification engines, and enhanced CI/CD pipelines with Jenkins & GitHub Actions."
+  },
+  {
+    "id": 7,
+    "info": "AI & LLM Skills",
+    "description": "AI and LLM expertise: Anthropic SDK (Claude), OpenAI SDK, LangChain, LangGraph, LangFuse, RAG (Retrieval Augmented Generation), FAISS, Chroma, Weaviate, Prompt Engineering"
+  },
+  {
+    "id": 8,
+    "info": "Frontend Skills",
+    "description": "Frontend development skills: React 18, Next.js, TypeScript, Redux Toolkit, Module Federation, Tailwind CSS, Material UI"
+  },
+  {
+    "id": 9,
+    "info": "Backend Skills",
+    "description": "Backend development skills: Python, FastAPI, Node.js, GraphQL, REST APIs, WebSockets, Prisma, Microservices"
+  },
+  {
+    "id": 10,
+    "info": "Cloud & DevOps Skills",
+    "description": "Cloud and DevOps skills: Azure Functions, Azure App Services, AWS Lambda, API Gateway, S3, SNS/SQS, Docker, Kubernetes, GitHub Actions, Jenkins"
+  },
+  {
+    "id": 11,
+    "info": "Database Skills",
+    "description": "Database skills: PostgreSQL, MongoDB, CosmosDB, Redis, MsSQL"
+  },
+  {
+    "id": 12,
+    "info": "Testing & Quality Skills",
+    "description": "Testing and quality assurance skills: Jest, React Testing Library, Playwright, Postman, OpenAPI/Swagger"
   }
 ]
